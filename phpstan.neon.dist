@@ -1,0 +1,15 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+
+parameters:
+    level: 6
+    paths:
+        - src
+        - database/factories
+
+    tmpDir: build/phpstan
+
+    ignoreErrors:
+
+    excludePaths:
+        - build

@@ -1,0 +1,14 @@
+{
+  "data": {
+    "account": {
+      "id": "acc_123",
+      "email": "owner@example.com",
+      "name": "Jane Doe",
+      "timezone": "Europe/Paris",
+      "organizations": [
+        { "id": "org_1", "name": "Acme Inc." },
+        { "id": "org_2", "name": "Acme Labs" }
+      ]
+    }
+  }
+}

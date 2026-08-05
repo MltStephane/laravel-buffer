@@ -1,0 +1,9 @@
+/tests
+/coverage
+/build
+/.phpunit.cache
+/.pest.cache
+composer.lock
+phpunit.xml
+.phpunit.result.cache
+.phpunit.cache

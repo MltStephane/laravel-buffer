@@ -1,0 +1,14 @@
+/vendor
+/composer.lock
+/.phpunit.cache
+/.pest.cache
+/build
+/coverage
+.phpunit.result.cache
+.phpunit.cache
+.phpstorm.meta.php
+_ide_*.php
+.php_cs.cache
+
+# OpenCode harness (local)
+/.opencode

@@ -1,0 +1,23 @@
+{
+  "data": {
+    "editPost": {
+      "post": {
+        "id": "post_new",
+        "status": "scheduled",
+        "text": "Edited text",
+        "channelId": "ch_1",
+        "channelService": "twitter",
+        "dueAt": null,
+        "sentAt": null,
+        "sharedNow": false,
+        "shareMode": "addToQueue",
+        "schedulingType": "automatic",
+        "isCustomScheduled": false,
+        "externalLink": null,
+        "error": null,
+        "createdAt": "2026-08-05T08:00:00+00:00",
+        "updatedAt": "2026-08-05T08:30:00+00:00"
+      }
+    }
+  }
+}

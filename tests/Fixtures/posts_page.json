@@ -1,0 +1,54 @@
+{
+  "data": {
+    "posts": {
+      "edges": [
+        {
+          "cursor": "cursor_1",
+          "node": {
+            "id": "post_1",
+            "status": "scheduled",
+            "text": "First post",
+            "channelId": "ch_1",
+            "channelService": "twitter",
+            "dueAt": "2026-08-06T10:00:00+00:00",
+            "sentAt": null,
+            "sharedNow": false,
+            "shareMode": "customScheduled",
+            "schedulingType": "automatic",
+            "isCustomScheduled": true,
+            "externalLink": null,
+            "error": null,
+            "createdAt": "2026-08-05T08:00:00+00:00",
+            "updatedAt": "2026-08-05T08:00:00+00:00"
+          }
+        },
+        {
+          "cursor": "cursor_2",
+          "node": {
+            "id": "post_2",
+            "status": "sent",
+            "text": "Second post",
+            "channelId": "ch_1",
+            "channelService": "twitter",
+            "dueAt": null,
+            "sentAt": "2026-08-01T12:00:00+00:00",
+            "sharedNow": true,
+            "shareMode": "shareNow",
+            "schedulingType": null,
+            "isCustomScheduled": false,
+            "externalLink": "https://twitter.com/acme/status/123",
+            "error": null,
+            "createdAt": "2026-08-01T11:59:00+00:00",
+            "updatedAt": "2026-08-01T12:00:00+00:00"
+          }
+        }
+      ],
+      "pageInfo": {
+        "endCursor": "cursor_2",
+        "hasNextPage": true,
+        "startCursor": "cursor_1",
+        "hasPreviousPage": false
+      }
+    }
+  }
+}

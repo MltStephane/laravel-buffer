@@ -1,0 +1,30 @@
+{
+  "data": {
+    "channels": [
+      {
+        "id": "ch_1",
+        "name": "acme",
+        "service": "twitter",
+        "descriptor": "Twitter Profile",
+        "avatar": "https://avatar.example.com/acme.png",
+        "externalLink": "https://twitter.com/acme",
+        "isDisconnected": false,
+        "isLocked": false,
+        "isQueuePaused": false,
+        "timezone": "Europe/Paris"
+      },
+      {
+        "id": "ch_2",
+        "name": "acmepage",
+        "service": "facebook",
+        "descriptor": "Facebook Page",
+        "avatar": null,
+        "externalLink": null,
+        "isDisconnected": true,
+        "isLocked": false,
+        "isQueuePaused": true,
+        "timezone": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    public function up(): void
+    {
+        Schema::create('buffer_publications', function (Blueprint $table) {
+            $table->string('id', 26)->primary();
+            $table->text('text');
+            $table->dateTime('due_at')->nullable();
+            $table->string('share_mode')->nullable();
+            $table->string('scheduling_type')->nullable();
+            $table->string('status')->default('draft');
+            $table->timestamps();
+        });
+    }
+};

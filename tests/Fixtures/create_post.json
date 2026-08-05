@@ -1,0 +1,23 @@
+{
+  "data": {
+    "createPost": {
+      "post": {
+        "id": "post_new",
+        "status": "scheduled",
+        "text": "Hello Buffer!",
+        "channelId": "ch_1",
+        "channelService": "twitter",
+        "dueAt": "2026-08-06T10:00:00+00:00",
+        "sentAt": null,
+        "sharedNow": false,
+        "shareMode": "customScheduled",
+        "schedulingType": "automatic",
+        "isCustomScheduled": true,
+        "externalLink": null,
+        "error": null,
+        "createdAt": "2026-08-05T08:00:00+00:00",
+        "updatedAt": "2026-08-05T08:00:00+00:00"
+      }
+    }
+  }
+}

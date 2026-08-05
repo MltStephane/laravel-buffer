@@ -1,0 +1,16 @@
+{
+  "data": {
+    "channel": {
+      "id": "ch_1",
+      "name": "acme",
+      "service": "twitter",
+      "descriptor": "Twitter Profile",
+      "avatar": "https://avatar.example.com/acme.png",
+      "externalLink": "https://twitter.com/acme",
+      "isDisconnected": false,
+      "isLocked": false,
+      "isQueuePaused": false,
+      "timezone": "Europe/Paris"
+    }
+  }
+}
