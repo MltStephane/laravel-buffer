@@ -97,7 +97,8 @@ final class BufferClient
         try {
             $response = $request->post((string) ($config['base_url'] ?? 'https://api.buffer.com'), [
                 'query' => $query,
-                'variables' => $variables,
+                // An empty PHP array encodes as a JSON list, which the API refuses with a 400.
+                'variables' => $variables === [] ? new \stdClass : $variables,
             ]);
         } catch (RequestException $exception) {
             // With retry enabled and throw = true, Laravel throws the last

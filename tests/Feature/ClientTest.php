@@ -40,6 +40,21 @@ it('sends a POST with authorization header and JSON body and returns data', func
     });
 });
 
+it('sends the variables of a query without variables as a JSON object, which the API requires', function () {
+    Http::fake([
+        'api.buffer.com*' => Http::response(fixture('account'), 200),
+    ]);
+
+    (new BufferClient('secret-key'))->query('query { account { id } }');
+
+    Http::assertSent(function (Request $request) {
+        expect(json_decode($request->body()))->toHaveProperty('variables')
+            ->and(json_decode($request->body())->variables)->toBeObject();
+
+        return true;
+    });
+});
+
 it('uses the configured api key by default and supports mutate', function () {
     Http::fake([
         'api.buffer.com*' => Http::response(fixture('delete_post'), 200),

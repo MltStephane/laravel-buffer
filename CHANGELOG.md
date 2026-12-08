@@ -2,6 +2,10 @@
 
 All notable changes to `mltstephane/laravel-buffer` will be documented in this file.
 
+## 0.0.2 - 2026-12-08
+
+- Fix: a query without variables (`account()->get()`) sent `"variables": []`, which the Buffer API refuses with a 400. Variables are now always sent as a JSON object.
+
 ## 1.1.0 - 2026-08-06
 
 - New `Buffer::publications()` resource for multi-channel publishing.
